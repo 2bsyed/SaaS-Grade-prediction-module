@@ -1,0 +1,9 @@
+.git
+__pycache__
+venv
+tests/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.env
